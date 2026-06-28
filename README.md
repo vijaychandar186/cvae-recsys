@@ -37,7 +37,7 @@ Reference Data ──► CVAE Training (β-annealed) ──► Synthetic Generat
 
 ## Notebook
 
-The main notebook [`notebooks/cvae_recsys.ipynb`](notebooks/cvae_recsys.ipynb) contains 7 sections:
+The notebook [`notebooks/cvae_recsys.ipynb`](notebooks/cvae_recsys.ipynb) contains 7 sections:
 
 1. **Data Loading & EDA** — sparsity analysis, popularity long-tail, rating distribution
 2. **CVAE Architecture & Training** — model definition, β-annealing, training curves
